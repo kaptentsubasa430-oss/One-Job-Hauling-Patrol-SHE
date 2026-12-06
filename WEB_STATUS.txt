@@ -1,0 +1,4 @@
+ONE JOB HAULING PATROL & SHE WEB V1.5.61
+Source basis: V1.5.61_ONE_JOB_HAULING_PATROL_SHE_FIXED.zip
+Purpose: Initial browser/GitHub Pages starter.
+Important: Not yet Firebase-connected; not full native Android feature parity; browser localStorage is local to the browser/device.
